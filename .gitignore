@@ -1,0 +1,16 @@
+node_modules/
+*.db
+*.db-*
+# added for the backup: never commit logins or keys
+.env
+.env.*
+!.env.example
+*.session
+tdata/
+*.pem
+*.key
+node_modules/
+__pycache__/
+*.db
+*.sqlite*
+*.log

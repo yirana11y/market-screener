@@ -1,0 +1,10 @@
+{
+  "name": "market-screener",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Terminal market screener: volume-up-price-flat, tokenized equity perps, Korean exchange listings. Public APIs only, no keys.",
+  "bin": { "ms": "./src/cli.js" },
+  "scripts": { "start": "node src/cli.js", "test": "node --disable-warning=ExperimentalWarning --test test/core.test.js" },
+  "engines": { "node": ">=24" }
+}
